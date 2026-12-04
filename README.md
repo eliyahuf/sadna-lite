@@ -2,6 +2,18 @@
 
 One chat window for **Claude** and **ChatGPT** together, on your own computer, with your own accounts.
 
+## Install with one command (easiest)
+
+Open **PowerShell** (Start menu → type "PowerShell") and paste:
+
+```powershell
+irm https://raw.githubusercontent.com/eliyahuf/sadna-lite/main/install.ps1 | iex
+```
+
+It installs everything Sadna Lite needs (Node.js, Git, Claude Code, ChatGPT's Codex) and Sadna Lite itself, puts a **Sadna Lite** shortcut on your Desktop, opens the sign-in pages for Claude and ChatGPT, and starts the app. Run it again any time to update. You can [read the script](install.ps1) first.
+
+Prefer doing it by hand? Follow the steps below.
+
 ## Download
 
 [⬇️ Download SadnaLite.zip (Windows)](https://github.com/eliyahuf/sadna-lite/releases/latest/download/SadnaLite.zip)

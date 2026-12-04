@@ -59,14 +59,12 @@ function Install-SadnaLite {
 
   Step "Sadna Lite"
   $dir = Join-Path $env:LOCALAPPDATA "SadnaLite"
-  $zip = Join-Path $env:TEMP "SadnaLite.zip"
   New-Item -ItemType Directory -Force -Path $dir | Out-Null
   Get-Process SadnaLite -ErrorAction SilentlyContinue | Stop-Process -Force   # an older copy that's running
   Start-Sleep -Milliseconds 500
-  Invoke-WebRequest "https://github.com/eliyahuf/sadna-lite/releases/latest/download/SadnaLite.zip" -OutFile $zip -UseBasicParsing -ErrorAction Stop
-  Expand-Archive -Path $zip -DestinationPath $dir -Force -ErrorAction Stop
-  Remove-Item $zip -Force
   $exe = Join-Path $dir "SadnaLite.exe"
+  Invoke-WebRequest "https://github.com/eliyahuf/sadna-lite/releases/latest/download/SadnaLite.exe" -OutFile $exe -UseBasicParsing -ErrorAction Stop
+  Set-Content -Path (Join-Path $dir "installed") -Value "yes"   # Sadna Lite won't ask again to add itself
   Unblock-File $exe   # no "Windows protected your PC" warning
   $ws = New-Object -ComObject WScript.Shell
   $lnk = $ws.CreateShortcut((Join-Path ([Environment]::GetFolderPath("Desktop")) "Sadna Lite.lnk"))

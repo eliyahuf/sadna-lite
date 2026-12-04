@@ -2,7 +2,22 @@
 
 One chat window for **Claude** and **ChatGPT** together, on your own computer, with your own accounts.
 
-## Install with one command (easiest)
+## Download
+
+[⬇️ Download SadnaLite.exe (Windows)](https://github.com/eliyahuf/sadna-lite/releases/latest/download/SadnaLite.exe)
+
+Open it. Nothing to unzip. The first time, it:
+
+1. Checks what's missing (Node.js, Git, Claude Code, ChatGPT's Codex) and **asks you** before installing it. Windows may also ask you to allow each one.
+2. Opens the sign-in pages for Claude and ChatGPT, so you sign in with your own accounts.
+3. Offers to add Sadna Lite to your computer, with a **Sadna Lite** shortcut on your Desktop.
+4. Opens Sadna Lite in your browser.
+
+If Windows says "Windows protected your PC", that's because the app isn't signed: click **More info**, then **Run anyway**.
+
+To update, download the new version and open it: it replaces the copy on your computer.
+
+### Or with one PowerShell command
 
 Open **PowerShell** (Start menu → type "PowerShell") and paste:
 
@@ -10,15 +25,11 @@ Open **PowerShell** (Start menu → type "PowerShell") and paste:
 irm https://raw.githubusercontent.com/eliyahuf/sadna-lite/main/install.ps1 | iex
 ```
 
-It installs everything Sadna Lite needs (Node.js, Git, Claude Code, ChatGPT's Codex) and Sadna Lite itself, puts a **Sadna Lite** shortcut on your Desktop, opens the sign-in pages for Claude and ChatGPT, and starts the app. Run it again any time to update. You can [read the script](install.ps1) first.
+It does the same steps without the questions. You can [read the script](install.ps1) first.
 
-Prefer doing it by hand? Follow the steps below.
+### Or by hand
 
-## Download
-
-[⬇️ Download SadnaLite.zip (Windows)](https://github.com/eliyahuf/sadna-lite/releases/latest/download/SadnaLite.zip)
-
-## Before you start (once)
+#### Before you start (once)
 
 1. Install **Node.js** from [nodejs.org](https://nodejs.org) and **Git for Windows** from [git-scm.com](https://git-scm.com/download/win) (Claude Code needs it on Windows).
 2. Install **Claude Code** from [claude.com/download](https://claude.com/download), or in a terminal:
@@ -32,9 +43,9 @@ Prefer doing it by hand? Follow the steps below.
    ```
    Then run `codex login` and sign in with your ChatGPT account.
 
-## Run it
+#### Run it
 
-1. Unzip the file and open `SadnaLite.exe`.
+1. Open `SadnaLite.exe`.
 2. A black window opens (keep it open while you use the app), and Sadna Lite opens in your browser. Opening it again just opens the page again.
 3. If Windows says "Windows protected your PC", that's because the app isn't signed: click **More info**, then **Run anyway**.
 

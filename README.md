@@ -44,7 +44,13 @@ If Claude or ChatGPT isn't installed or signed in yet, open **Settings → Agent
 
 - **Chat**: send a message to Claude, to ChatGPT, or to Auto, which picks one for you.
 - **Both**: Claude and ChatGPT answer the same message, side by side.
+- **Attach** pictures, videos and files (the clip button, or drag them in). Agents read them from your computer.
+- **Make a picture**: the picture button → Picture, then describe it. ChatGPT draws it.
+- **Deep research**: the same button → Deep research, for questions that need several rounds of searching.
+- **Memory**: Sadna Lite remembers what you worked on and what you like, on your computer, so new chats already know you. See and edit it under Memory.
+- **Skills**: Claude Code skills you've installed are picked up and used when a message needs one.
+- **Undo**: every file the agents change can be put back with one click.
 
 ## Privacy
 
-Everything stays on your computer. Chats and settings are saved in `%APPDATA%\Sadna Lite`, and files in the `SadnaLite` folder in your user folder. Every install starts fresh and empty. Sadna Lite never sees or stores a password: Claude and ChatGPT sign in through their own official apps.
+Everything stays on your computer. Chats, memory and settings are saved in `%APPDATA%\Sadna Lite`, and files in the `SadnaLite` folder in your user folder. Every install starts fresh and empty. Sadna Lite never sees or stores a password: Claude and ChatGPT sign in through their own official apps.

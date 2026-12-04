@@ -1,38 +1,36 @@
 # Sadna Lite
 
-צ'אט אחד עם **Claude** ו-**ChatGPT** ביחד, על המחשב שלך, עם החשבונות שלך.
+One chat window for **Claude** and **ChatGPT** together, on your own computer, with your own accounts.
 
-One chat window for Claude and ChatGPT together, on your own computer, with your own accounts.
+## Download
 
-## הורדה
+[⬇️ Download SadnaLite.zip (Windows)](https://github.com/eliyahuf/sadna-lite/releases/latest/download/SadnaLite.zip)
 
-[⬇️ להורדת SadnaLite.zip (Windows)](https://github.com/eliyahuf/sadna-lite/releases/latest/download/SadnaLite.zip)
+## Before you start (once)
 
-## מה צריך לפני (פעם אחת)
-
-1. **Node.js** מ-[nodejs.org](https://nodejs.org).
-2. **Claude Code**: מ-[claude.com/download](https://claude.com/download), או בטרמינל:
+1. Install **Node.js** from [nodejs.org](https://nodejs.org).
+2. Install **Claude Code** from [claude.com/download](https://claude.com/download), or in a terminal:
    ```
    npm install -g @anthropic-ai/claude-code
    ```
-   ואז להריץ `claude` פעם אחת ולהתחבר עם החשבון שלך.
-3. **ChatGPT (Codex)**: בטרמינל:
+   Then run `claude` once and sign in with your account.
+3. Install **ChatGPT (Codex)** in a terminal:
    ```
    npm install -g @openai/codex
    ```
-   ואז `codex login` ולהתחבר עם חשבון ה-ChatGPT שלך.
+   Then run `codex login` and sign in with your ChatGPT account.
 
-## הפעלה
+## Run it
 
-1. לחלץ את ה-zip ולפתוח את `SadnaLite.exe`.
-2. נפתח חלון שחור (להשאיר אותו פתוח), והאפליקציה נפתחת בדפדפן.
-3. אם Windows מזהיר ("Windows protected your PC"), זה כי התוכנה לא חתומה: **More info** ← **Run anyway**.
+1. Unzip the file and open `SadnaLite.exe`.
+2. A black window opens (keep it open while you use the app), and Sadna Lite opens in your browser.
+3. If Windows says "Windows protected your PC", that's because the app isn't signed: click **More info**, then **Run anyway**.
 
-## שימוש
+## Use it
 
-- **Chat**: שולחים ל-Claude, ל-ChatGPT, או Auto שבוחר לבד.
-- **Both**: שניהם עונים על אותה שאלה, זה ליד זה.
+- **Chat**: send a message to Claude, to ChatGPT, or to Auto, which picks one for you.
+- **Both**: Claude and ChatGPT answer the same message, side by side.
 
-## פרטיות
+## Privacy
 
-הכל נשאר אצלך: הצ'אטים וההגדרות נשמרים במחשב שלך (`%APPDATA%\Sadna Lite`), והקבצים בתיקייה `SadnaLite` שבתיקיית המשתמש. כל התקנה מתחילה נקייה. Sadna Lite לא רואה ולא שומרת סיסמאות: Claude ו-ChatGPT מתחברים דרך האפליקציות הרשמיות שלהם.
+Everything stays on your computer. Chats and settings are saved in `%APPDATA%\Sadna Lite`, and files in the `SadnaLite` folder in your user folder. Every install starts fresh and empty. Sadna Lite never sees or stores a password: Claude and ChatGPT sign in through their own official apps.

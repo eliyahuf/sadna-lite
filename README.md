@@ -8,7 +8,7 @@ One chat window for **Claude** and **ChatGPT** together, on your own computer, w
 
 ## Before you start (once)
 
-1. Install **Node.js** from [nodejs.org](https://nodejs.org).
+1. Install **Node.js** from [nodejs.org](https://nodejs.org) and **Git for Windows** from [git-scm.com](https://git-scm.com/download/win) (Claude Code needs it on Windows).
 2. Install **Claude Code** from [claude.com/download](https://claude.com/download), or in a terminal:
    ```
    npm install -g @anthropic-ai/claude-code
@@ -23,8 +23,10 @@ One chat window for **Claude** and **ChatGPT** together, on your own computer, w
 ## Run it
 
 1. Unzip the file and open `SadnaLite.exe`.
-2. A black window opens (keep it open while you use the app), and Sadna Lite opens in your browser.
+2. A black window opens (keep it open while you use the app), and Sadna Lite opens in your browser. Opening it again just opens the page again.
 3. If Windows says "Windows protected your PC", that's because the app isn't signed: click **More info**, then **Run anyway**.
+
+If Claude or ChatGPT isn't installed or signed in yet, open **Settings → Agents**: it shows which one, with an **Install** or **Sign in** button.
 
 ## Use it
 
